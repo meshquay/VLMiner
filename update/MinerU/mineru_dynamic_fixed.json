@@ -1,0 +1,59 @@
+{
+    "bucket_info": {
+        "bucket-name-1": [
+            "ak",
+            "sk",
+            "endpoint"
+        ],
+        "bucket-name-2": [
+            "ak",
+            "sk",
+            "endpoint"
+        ]
+    },
+    "models-dir": "../../models",
+    "device-mode": "cuda",
+    "layout-config": {
+        "model": "doclayout_yolo",
+        "device": "cuda",
+        "conf_thres": 0.25,
+        "iou_thres": 0.45,
+        "imgsz": 1024,
+        "batch_size": 1
+    },
+    "formula-config": {
+        "enable": false,
+        "model": "unimernet_small",
+        "device": "cuda",
+        "batch_size": 0,
+        "conf_thres": 0.0
+    },
+    "table-config": {
+        "model": "rapid_table",
+        "device": "cuda",
+        "enable": true,
+        "max_time": 200
+    },
+    "ocr-config": {
+        "model": "paddleocr_torch",
+        "device": "cuda",
+        "det_batch_size": 1,
+        "rec_batch_size": 1,
+        "show_log": false,
+        "det_db_thresh": 0.3,
+        "det_db_box_thresh": 0.6,
+        "det_db_unclip_ratio": 1.5
+    },
+    "reading-order-config": {
+        "model": "layoutreader",
+        "device": "cuda"
+    },
+    "language-detection-config": {
+        "model": "fasttext-langdetect",
+        "device": "cuda"
+    },
+    "vlm-config": {
+        "model": "",
+        "device": ""
+    }
+} 

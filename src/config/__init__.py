@@ -1,0 +1,23 @@
+"""配置"""
+
+from .constants import ContentType, BlockType
+from .settings import CONFIG
+from .prompts import (
+    TEXT_REVISION_PROMPT_DEFAULT,
+    TEXT_REVISION_PROMPT_FALLBACK,
+    IMAGE_CLASSIFICATION_PROMPT,
+    FORMULA_ANALYSIS_PROMPT,
+    TABLE_ANALYSIS_PROMPT
+)
+
+__all__ = [
+    'ContentType',
+    'BlockType',
+    'CONFIG',
+    'TEXT_REVISION_PROMPT_DEFAULT',
+    'TEXT_REVISION_PROMPT_FALLBACK',
+    'IMAGE_CLASSIFICATION_PROMPT',
+    'FORMULA_ANALYSIS_PROMPT',
+    'TABLE_ANALYSIS_PROMPT'
+]
+

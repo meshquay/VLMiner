@@ -1,0 +1,191 @@
+# MinerU + Gemini OCR Project .gitignore
+
+# ==========================================
+# Python
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ==========================================
+# 备份文件
+# ==========================================
+*.backup
+*.backup*
+*.bak
+*.old
+*_backup.py
+*_backup*.py
+*.comprehensive_backup
+*.critical_backup
+*.final_backup
+*.quick_backup
+*.simple_backup
+*.syntax_backup
+
+# ==========================================
+# 日志文件
+# ==========================================
+*.log
+tmplog.txt
+*_crash.log
+*_initialization.log
+
+# ==========================================
+# 临时和测试文件
+# ==========================================
+Untitled*.py
+temp/
+tmp/
+test_*.png
+test_*.jpg
+test_*.jpeg
+test_*.gif
+*_test.pdf
+test.code-profile
+.claude/
+
+# ==========================================
+# 输出目录（保留主输出目录）
+# ==========================================
+output_test/
+output_debug*/
+output_*_test/
+output_*_test*/
+output_local_test/
+output_simple*/
+test_output/
+test_*_output/
+debug_test_output/
+nougat_output/
+output_pdfs/
+output/
+
+
+# ==========================================
+# 开发和调试脚本
+# ==========================================
+debug_*.py
+test_*.py
+fix_*.py
+*_fix.py
+*_test.py
+diagnostic_*.py
+profile_*.py
+analyze_*.py
+investigate_*.py
+quick_*.py
+*_solution.py
+simple_test.py
+*_tester.py
+
+# 但保留官方测试目录
+!tests/
+!update/MinerU/tests/
+
+# ==========================================
+# 开发文档和笔记
+# ==========================================
+*_analysis.md
+*_improvements.md
+*_solution.md
+*_fix.md
+*_plan.md
+logic.txt
+tmplog.txt
+
+# 但保留官方文档
+!README.md
+!README_zh-CN.md
+!LICENSE.md
+!INSTALL.md
+!SECURITY.md
+!MinerU_CLA.md
+!MANIFEST.in
+!PROJECT_CLEANUP_REPORT.md
+!CLEANUP_SUMMARY.md
+!DEPENDENCIES.md
+
+# ==========================================
+# IDE 和编辑器
+# ==========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ==========================================
+# 配置文件备份
+# ==========================================
+*.json.backup
+*.json.backup*
+*.json.bak
+cuda_mineru_config.json.backup
+
+# ==========================================
+# 模型文件（太大，不要提交到 Git）
+# ==========================================
+models/
+MinerU25/models/
+*.pt
+*.pth
+*.onnx
+*.bin
+*.safetensors
+*.msgpack
+*.h5
+*.pkl
+*.pickle
+
+# 但保留模型目录结构和下载脚本
+!models/.gitkeep
+!models/README.md
+!download_models.py
+!MinerU25/mineru/model/
+!MinerU25/mineru/model/**/*.py
+!MinerU25/mineru/model/**/__init__.py
+
+# ==========================================
+# 特定项目文件
+# ==========================================
+sitecustomize.py
+yolo11n.pt
+
+# ==========================================
+# 其他
+# ==========================================
+*.pyc
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.hypothesis/
+.mypy_cache/
+.dmypy.json
+dmypy.json
