@@ -1,6 +1,6 @@
 # VLMiner - Vision Language Model Enhanced PDF Processor
 
-[![Version](https://img.shields.io/badge/version-2.0.0-blue.svg)](https://github.com/bogerman1/vlminer)
+[![Version](https://img.shields.io/badge/version-2.0.0-blue.svg)](https://github.com/meshquay/VLMiner)
 [![Python](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/downloads/)
 [![License](https://img.shields.io/badge/license-Apache%202.0-green.svg)](LICENSE)
 [![MinerU](https://img.shields.io/badge/MinerU-2.5.4-orange.svg)](https://github.com/opendatalab/MinerU)
@@ -22,7 +22,7 @@
 
 ```bash
 # 克隆仓库
-git clone https://github.com/bogerman1/vlminer.git
+git clone https://github.com/meshquay/VLMiner.git
 cd vlminer
 
 # 创建环境
